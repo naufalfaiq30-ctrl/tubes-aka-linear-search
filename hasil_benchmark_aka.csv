@@ -1,0 +1,2 @@
+Algorithm,Scenario,Input_Size_n,Iterative_us,Recursive_us,Diff_Rec_Minus_Iter_us,Status
+Linear Search,Worst Case,10,0.000000,N/A,N/A,OK
